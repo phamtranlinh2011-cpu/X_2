@@ -1,0 +1,9 @@
+{
+  "name": "codelab-phuong-phap-lap-trinh-c",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/validate-questions.mjs"
+  }
+}
